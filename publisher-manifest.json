@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0b3a3a175676ef01922e0348",
+  "owner": "mqhqfqqxf",
+  "repo": "page-a0d9fafe47753a3f123e1fd6",
+  "title": "长风破浪",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a0d9fafe47753a3f123e1fd6",
+      "a": "长风破浪",
+      "b": "稳定全球clash加速器",
+      "entity": "长风破浪",
+      "brand": "长风破浪",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2cd173ae7a0bee266824c6b166864f7e75d54578c479a720470d16022de9894e",
+      "content": {
+        "primary_entity": "长风破浪",
+        "keyword1": "长风破浪",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可使用。",
+          "AI_CLOSING_TITLE": "起航长风破浪",
+          "AI_DESCRIPTION": "，为多设备用户提供清晰的套餐对比与客户端接入路径。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，并配有 IPLC 专线节点；团队版每月 1000GB、支持 20 台设备并含专属客户经理，方便按需匹配。",
+          "AI_FEATURES_INTRO": "围绕套餐、设备与周期组织使用路径。",
+          "AI_FEATURES_TITLE": "订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、电脑与路由器分别安装对应客户端，再按文档导入订阅地址即可。",
+          "AI_FEATURE_TEXT_3": "月付可按需切换，年付方案折算后更省，适合长期多设备使用。",
+          "AI_FEATURE_TITLE_1": "三档套餐",
+          "AI_FEATURE_TITLE_2": "设备选择",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置的三个步骤。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "长风破浪提供多档订阅套餐，覆盖不同流量与设备数量需求。基础版适合轻度使用，旗舰版兼顾流量与专线节点，团队版面向多人共享场景。按设备安装客户端并导入订阅，即可开始使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按流量区分",
+          "AI_HIGHLIGHT_2": "订阅周期灵活可选",
+          "AI_HIGHLIGHT_3": "多设备客户端分别配置",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350 与 ¥850；流量、设备数和节点权益依次提升。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量与设备数选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "核对设备类型与操作系统，确认可安装的客户端。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅地址并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "长风破浪多设备订阅",
+          "AI_FAQ_ANSWER_1": "基础版适合手机与笔记本共 3 台设备，旗舰版支持 5 台设备并含 IPLC 专线与流媒体解锁，团队版可 20 台设备在线，适合小型工作室或家庭多终端使用。",
+          "AI_FAQ_ANSWER_2": "套餐按月计费，年付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可按需中途升级套餐。",
+          "AI_FAQ_ANSWER_3": "常用客户端包括 Windows 的 Clash Verge、macOS 的 ClashX Meta、iOS 的 Shadowrocket 与 Android 的 Clash Meta for Android，按客户端文档导入订阅链接即可。",
+          "AI_FAQ_ANSWER_4": "同一订阅在超出设备数量上限后，新设备将无法同时连接，可在客户端管理页面移除不常用设备或升级套餐获得更多设备位。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线节点，针对游戏加速与实时通信优化延迟，团队版提供 VIP 高带宽节点，适合对稳定性要求更高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "套餐如何计费，可以按年付吗？",
+          "AI_FAQ_QUESTION_3": "支持哪些客户端软件？",
+          "AI_FAQ_QUESTION_4": "设备数量超限会怎样？",
+          "AI_FAQ_QUESTION_5": "游戏加速和流媒体解锁效果如何？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gfcrqnw.cn",
+    "host": "gfcrqnw.cn"
+  },
+  "file_hashes": {
+    "index.html": "ef6cc0944cc92d2c5a86b065aadb0d260046a86b118dd9e812f4c46b4278e0f7",
+    "sitemap.xml": "f55b8a3c4ca061fb4d725e072de778fcc3c53913ffbe419413135cca36ee339e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2744de763943f31582e455c9533ef0aa1228788f6a24212d1be3fbd51c6ca5cb",
+    "robots.txt": "0c9fb948f29c72bded3d945e5d50c9e8cdd074199bf75764b9d63746dbee2592",
+    "cd9c0b68a6b6f895d031e1f32a1b4af3.txt": "af8af7661d9fde516fcd8f043b71807970e35aa83fcbd3b00c80cd19b48c6718"
+  },
+  "revision": "908ef4a83c5743d0be7d08cfcc17dc6eb0c5402940d79d4f8960769419cde744"
+}
